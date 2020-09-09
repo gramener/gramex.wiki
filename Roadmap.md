@@ -1,6 +1,6 @@
 # Gramex Roadmap
 
-Gramex roadmap outlines different components to support Gramener's main objective: Insights as Stories.
+Gramex roadmap outlines different components to support Gramener's mission: Insights as Stories.
 
 ## Chart narratives
 
