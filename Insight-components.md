@@ -11,8 +11,9 @@ Insight components are meant for analysts (in and outside Gramener) to solve for
 
 **Design mock-up**: Imagine this inside an IPython notebook cell.
 
+![Cluster component](img/cluster.gif)
 
 Notes:
 
-- Insight components are **embeddable**. Apart from Jupyter, this could be embeddable in BI tools and Excel as plugins, and on web apps. 
+- Insight components are **embeddable**. Apart from Jupyter, this could be embeddable in BI tools and Excel as plugins, and on web apps.
 - Insight components are **exportable** into Excel and BI tools
